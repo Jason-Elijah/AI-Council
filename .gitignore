@@ -1,0 +1,5 @@
+.env
+chats.json
+chat_history.json
+usage.json
+__pycache__/
